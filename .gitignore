@@ -1,0 +1,15 @@
+# generated database (пересоздаётся через src/generate_data.py)
+data/*.db
+
+# python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
